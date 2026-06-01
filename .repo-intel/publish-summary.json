@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/LittleBigMouse",
+    "generatedAt":  "2026-06-01T06:05:57.7030114Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  2340179,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "092ea12e8965b11fbe67195c72f60c65bb0f0b4b",
+                     "path":  ".repo-intel/branches/remote-origin/master__092ea12e8965/repo-map-full.json",
+                     "bytes":  2336435
+                 }
+             ]
+}
